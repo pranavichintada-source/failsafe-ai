@@ -1,4 +1,4 @@
-# 🚀 FailSafe AI: Predictive Failure Intelligence & Decision Engine
+# FailSafe AI: Predictive Failure Intelligence & Decision Engine
 
 A real-time AI decision intelligence system that predicts failure, explains why, and recommends optimal actions.
 
@@ -9,14 +9,14 @@ A real-time AI decision intelligence system that predicts failure, explains why,
 
 ---
 
-## 🎥 UI Demo
+## UI Demo
 
-👉 **Watch the system in action:**  
+ **Watch the system in action:**  
 [Demo Video] https://youtu.be/IX5bQTE9X4k
 
 ---
 
-## 🌍 Overview
+## Overview
 
 FailSafe AI is an **AI-powered decision intelligence system** designed to predict system failures before they happen and recommend optimal actions in real time.
 
@@ -34,23 +34,23 @@ into a unified **mission-control-style dashboard**.
 
 ---
 
-## 🧠 Core Capabilities
+## Core Capabilities
 
-### 🔍 Predict Failure Before It Happens
+### Predict Failure Before It Happens
 - Uses **LSTM sequence modeling**
 - Detects temporal patterns in system behavior
 
-### ⚠️ Real-Time Risk Scoring
+### Real-Time Risk Scoring
 - Combines anomaly + model outputs  
 - Generates a **dynamic risk score (0–100%)**
 
-### 🧩 Explainability Engine
+### Explainability Engine
 - Identifies:
   - risk-increasing features  
   - stabilizing signals  
 - Makes AI decisions transparent
 
-### ⚙️ Decision Engine
+### Decision Engine
 - Evaluates multiple actions  
 - Scores based on:
   - risk reduction  
@@ -58,7 +58,7 @@ into a unified **mission-control-style dashboard**.
   - mission impact  
 - Outputs **best action**
 
-### 🧪 What-If Simulator
+### What-If Simulator
 - Simulate operator decisions  
 - Observe changes in:
   - risk score  
@@ -67,7 +67,7 @@ into a unified **mission-control-style dashboard**.
 
 ---
 
-## 📊 Example Output
+## Example Output
 
 ```json
 {
@@ -81,21 +81,21 @@ into a unified **mission-control-style dashboard**.
 
 ---
 
-## 🛰️ Dashboard (Mission Control UI)
+## Dashboard (Mission Control UI)
 
 Features:
-- 🌍 Earth-centered system visualization  
-- 🚨 mission alert system  
-- 📡 live telemetry streaming  
-- 🧠 explainability panels  
-- 📊 risk trends  
-- ⚙️ recommended actions  
-- 🧪 what-if simulation  
-- 🧩 subsystem health monitoring  
+- Earth-centered system visualization  
+- Mission alert system  
+- Live telemetry streaming  
+- Explainability panels  
+- Risk trends  
+- Recommended actions  
+- What-if simulation  
+- Subsystem health monitoring  
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```text
 Raw Telemetry Data
@@ -117,7 +117,7 @@ Dashboard (Streamlit UI)
 
 ---
 
-## 🧪 Models Used
+## Models Used
 
 ### 1. Anomaly Detection
 - Detects abnormal behavior  
@@ -133,7 +133,7 @@ Dashboard (Streamlit UI)
 
 ---
 
-## 📈 Model Performance
+## Model Performance
 
 | Model | Precision | Recall | F1 Score |
 |------|--------|--------|---------|
@@ -142,7 +142,7 @@ Dashboard (Streamlit UI)
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 - Python  
 - Pandas / NumPy  
@@ -153,7 +153,7 @@ Dashboard (Streamlit UI)
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### Backend
 ```bash
@@ -167,7 +167,7 @@ streamlit run dashboard.py
 
 ---
 
-## 💡 What Makes This Different
+## What Makes This Different
 
 Most systems:
 - detect anomalies  
@@ -178,11 +178,11 @@ FailSafe AI:
 - recommends actions  
 - simulates decisions  
 
-👉 Moves from **monitoring → intelligence → decision-making**
+Moves from **monitoring → intelligence → decision-making**
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Real-time streaming telemetry  
 - Multi-unit monitoring  
@@ -192,38 +192,17 @@ FailSafe AI:
 
 ---
 
-## 📚 Data Source
+## Data Source
 
 NASA Turbofan Engine Degradation Simulation Dataset (CMAPSS)
 
----
-
-## 👤 Author
-
-Built by a Computer Science student focused on:
-- Artificial Intelligence  
-- Decision Systems  
-- Real-world impact  
-
----
-
-## 📖 Citation and Attribution
+## Citation and Attribution
 
 If you use this project in research, presentations, or derivative work, please reference this repository.
 
 This project was developed as a proof-of-concept for uncertainty-aware decision optimization in intelligent systems.
 
 For questions or collaboration, feel free to open an issue.
-
----
-
-## ⭐ Final Thought
-
-This project is not just about predicting failure.
-
-It’s about building systems that:
-
-> **understand risk, explain it, and act on it.**
 
 ---
 
